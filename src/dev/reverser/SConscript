@@ -1,0 +1,6 @@
+Import('*')
+
+SimObject('Reverser.py', sim_objects=['Reverser'])
+Source('reverser.cc')
+DebugFlag('Reverser')
+
